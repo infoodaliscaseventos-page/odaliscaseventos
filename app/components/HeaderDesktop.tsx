@@ -1,3 +1,4 @@
+
 "use client";
 
 import { usePathname } from "next/navigation";
@@ -16,8 +17,6 @@ export default function HeaderDesktop() {
 
   return (
     <div className="mx-auto hidden h-20 max-w-7xl items-center justify-between px-8 lg:flex">
-      {/* Logo */}
-
       <a href={isEnglish ? "/en" : "/"} className="flex items-center">
         <img
           src="/images/logo/logo.png"
@@ -26,61 +25,40 @@ export default function HeaderDesktop() {
         />
       </a>
 
-      {/* Navegación */}
-
       <nav className="flex items-center gap-8 uppercase tracking-[0.18em] text-[12px] text-white">
-        <a
-          href={isEnglish ? "/en" : "/"}
-          className="transition hover:text-amber-400"
-        >
+        <a href={isEnglish ? "/en" : "/"} className="transition hover:text-amber-400">
           {isEnglish ? "HOME" : "INICIO"}
         </a>
 
         <a
-          href={isEnglish ? "/en#experiencias" : "#experiencias"}
+          href={isEnglish ? "/en/experiences" : "/experiencias"}
           className="transition hover:text-amber-400"
         >
           {isEnglish ? "EXPERIENCES" : "EXPERIENCIAS"}
         </a>
 
-        <a
-          href={isEnglish ? "/en#experiencias" : "#experiencias"}
-          className="transition hover:text-amber-400"
-        >
+        <a href={isEnglish ? "/en#artistas" : "/#artistas"} className="transition hover:text-amber-400">
           {isEnglish ? "ARTISTS" : "ARTISTAS"}
         </a>
 
-        <a
-          href={isEnglish ? "/en#gastronomia" : "#gastronomia"}
-          className="transition hover:text-amber-400"
-        >
+        <a href={isEnglish ? "/en#gastronomia" : "/#gastronomia"} className="transition hover:text-amber-400">
           {isEnglish ? "GASTRONOMY" : "GASTRONOMÍA"}
         </a>
 
-        <a
-          href={isEnglish ? "/en#nosotros" : "#nosotros"}
-          className="transition hover:text-amber-400"
-        >
+        <a href={isEnglish ? "/en#nosotros" : "/#nosotros"} className="transition hover:text-amber-400">
           {isEnglish ? "ABOUT" : "NOSOTROS"}
         </a>
 
-        <a
-          href={isEnglish ? "/en#contacto" : "#contacto"}
-          className="transition hover:text-amber-400"
-        >
+        <a href={isEnglish ? "/en#contacto" : "/#contacto"} className="transition hover:text-amber-400">
           {isEnglish ? "CONTACT" : "CONTACTO"}
         </a>
       </nav>
-
-      {/* Idioma + Botón */}
 
       <div className="flex items-center gap-5">
         <a
           href="/"
           className={`text-sm uppercase tracking-[0.2em] transition ${
-            isEnglish
-              ? "text-zinc-400 hover:text-amber-400"
-              : "text-amber-400 hover:text-amber-300"
+            isEnglish ? "text-zinc-400 hover:text-amber-400" : "text-amber-400 hover:text-amber-300"
           }`}
         >
           ES
@@ -89,9 +67,7 @@ export default function HeaderDesktop() {
         <a
           href="/en"
           className={`text-sm uppercase tracking-[0.2em] transition ${
-            isEnglish
-              ? "text-amber-400 hover:text-amber-300"
-              : "text-zinc-400 hover:text-amber-400"
+            isEnglish ? "text-amber-400 hover:text-amber-300" : "text-zinc-400 hover:text-amber-400"
           }`}
         >
           EN
