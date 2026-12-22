@@ -9,13 +9,7 @@ export default function HeaderMobile() {
   const isEnglish = pathname.startsWith("/en");
   const [open, setOpen] = useState(false);
 
-  const whatsappText = isEnglish
-    ? "Hello, I would like to request a proposal for an event."
-    : "Hola, quisiera solicitar una propuesta para un evento.";
-
-  const whatsappLink = `https://wa.me/541162721696?text=${encodeURIComponent(
-    whatsappText
-  )}`;
+  const proposalLink = isEnglish ? "/en#contacto" : "/#contacto";
 
   const closeMenu = () => setOpen(false);
 
@@ -98,9 +92,7 @@ export default function HeaderMobile() {
             </div>
 
             <a
-              href={whatsappLink}
-              target="_blank"
-              rel="noopener noreferrer"
+              href={proposalLink}
               onClick={closeMenu}
               className="mt-3 rounded-full border border-amber-500 px-6 py-4 text-center text-xs tracking-[0.2em] text-amber-400 transition hover:bg-amber-500 hover:text-black"
             >

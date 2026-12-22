@@ -7,13 +7,7 @@ export default function HeaderDesktop() {
   const pathname = usePathname();
   const isEnglish = pathname.startsWith("/en");
 
-  const whatsappText = isEnglish
-    ? "Hello, I would like to request a proposal for an event."
-    : "Hola, quisiera solicitar una propuesta para un evento.";
-
-  const whatsappLink = `https://wa.me/541162721696?text=${encodeURIComponent(
-    whatsappText
-  )}`;
+  const proposalLink = isEnglish ? "/en#contacto" : "/#contacto";
 
   return (
     <div className="mx-auto hidden h-20 max-w-7xl items-center justify-between px-8 lg:flex">
@@ -74,9 +68,7 @@ export default function HeaderDesktop() {
         </a>
 
         <a
-          href={whatsappLink}
-          target="_blank"
-          rel="noopener noreferrer"
+          href={proposalLink}
           className="rounded-full border border-amber-500 px-6 py-3 text-[11px] uppercase tracking-[0.18em] text-amber-400 transition-all duration-300 hover:bg-amber-500 hover:text-black"
         >
           {isEnglish ? "REQUEST A PROPOSAL" : "SOLICITAR PROPUESTA"}

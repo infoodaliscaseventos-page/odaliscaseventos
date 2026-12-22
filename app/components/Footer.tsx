@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Mail, Phone } from "lucide-react";
@@ -8,21 +9,20 @@ export default function Footer() {
   const isEnglish = pathname.startsWith("/en");
 
   const whatsappText = isEnglish
-    ? "Hello, I would like to request a proposal for an event."
-    : "Hola, quisiera solicitar una propuesta para un evento.";
+    ? "Hello, I would like to contact Odaliscas Eventos."
+    : "Hola, quisiera comunicarme con Odaliscas Eventos.";
 
   const whatsappLink = `https://wa.me/541162721696?text=${encodeURIComponent(
     whatsappText
   )}`;
 
+  const proposalLink = isEnglish ? "/en#contacto" : "/#contacto";
   const instagramLink = "https://instagram.com/odaliscas.eventos";
 
   return (
     <footer className="border-t border-white/10 bg-[#030303]">
       <div className="mx-auto max-w-7xl px-6 py-24 md:px-8">
         <div className="grid gap-16 lg:grid-cols-[1.3fr_1fr_1fr]">
-
-          {/* Marca */}
 
           <div>
             <img
@@ -48,8 +48,6 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Navegación */}
-
           <div>
             <h4 className="mb-8 text-sm uppercase tracking-[0.45em] text-amber-400">
               {isEnglish ? "Navigation" : "Navegación"}
@@ -57,36 +55,34 @@ export default function Footer() {
 
             <nav className="space-y-5">
               <a
-                href={isEnglish ? "/en" : "#"}
+                href={isEnglish ? "/en" : "/"}
                 className="block text-zinc-300 transition hover:text-amber-400"
               >
                 {isEnglish ? "Home" : "Inicio"}
               </a>
 
               <a
-                href={isEnglish ? "/en#experiencias" : "#experiencias"}
+                href={isEnglish ? "/en#experiencias" : "/#experiencias"}
                 className="block text-zinc-300 transition hover:text-amber-400"
               >
                 {isEnglish ? "Experiences" : "Experiencias"}
               </a>
 
               <a
-                href={isEnglish ? "/en#nosotros" : "#nosotros"}
+                href={isEnglish ? "/en#nosotros" : "/#nosotros"}
                 className="block text-zinc-300 transition hover:text-amber-400"
               >
                 {isEnglish ? "About us" : "Nosotros"}
               </a>
 
               <a
-                href={isEnglish ? "/en#contacto" : "#contacto"}
+                href={proposalLink}
                 className="block text-zinc-300 transition hover:text-amber-400"
               >
                 {isEnglish ? "Request a proposal" : "Solicitar propuesta"}
               </a>
             </nav>
           </div>
-
-          {/* Contacto */}
 
           <div>
             <h4 className="mb-8 text-sm uppercase tracking-[0.45em] text-amber-400">
@@ -101,7 +97,6 @@ export default function Footer() {
                 className="flex items-center gap-4 text-zinc-300 transition hover:text-amber-400"
               >
                 <Phone size={18} strokeWidth={1.5} />
-
                 <span>+54 11 6272 1696</span>
               </a>
 
@@ -110,7 +105,6 @@ export default function Footer() {
                 className="flex items-center gap-4 text-zinc-300 transition hover:text-amber-400"
               >
                 <Mail size={18} strokeWidth={1.5} />
-
                 <span>info.odaliscaseventos@gmail.com</span>
               </a>
 
@@ -136,23 +130,9 @@ export default function Footer() {
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 >
-                  <rect
-                    width="20"
-                    height="20"
-                    x="2"
-                    y="2"
-                    rx="5"
-                    ry="5"
-                  />
-
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
                   <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-
-                  <line
-                    x1="17.5"
-                    x2="17.51"
-                    y1="6.5"
-                    y2="6.5"
-                  />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
                 </svg>
 
                 <span>@odaliscas.eventos</span>
