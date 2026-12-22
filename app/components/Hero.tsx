@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -81,8 +82,8 @@ export default function Hero() {
             <a
               href={
                 isEnglish
-                  ? "https://wa.me/5491125402146?text=Hello!%20I%20would%20like%20to%20design%20an%20event%20with%20Odaliscas%20Eventos."
-                  : "https://wa.me/5491125402146?text=Hola!%20Quisiera%20dise%C3%B1ar%20un%20evento%20con%20Odaliscas%20Eventos."
+                  ? "https://wa.me/5491162721696?text=Hello!%20I%20would%20like%20to%20design%20an%20event%20with%20Odaliscas%20Eventos."
+                  : "https://wa.me/5491162721696?text=Hola!%20Quisiera%20dise%C3%B1ar%20un%20evento%20con%20Odaliscas%20Eventos."
               }
               target="_blank"
               rel="noopener noreferrer"
