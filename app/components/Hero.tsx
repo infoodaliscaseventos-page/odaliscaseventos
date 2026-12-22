@@ -80,13 +80,7 @@ export default function Hero() {
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
 
             <a
-              href={
-                isEnglish
-                  ? "https://wa.me/5491162721696?text=Hello!%20I%20would%20like%20to%20design%20an%20event%20with%20Odaliscas%20Eventos."
-                  : "https://wa.me/5491162721696?text=Hola!%20Quisiera%20dise%C3%B1ar%20un%20evento%20con%20Odaliscas%20Eventos."
-              }
-              target="_blank"
-              rel="noopener noreferrer"
+              href={isEnglish ? "/en#contacto" : "/#contacto"}
               className="rounded-full bg-amber-400 px-7 py-3 text-center text-xs font-medium text-black transition-all duration-300 hover:scale-[1.02] hover:bg-amber-300 md:px-8 md:py-3.5 md:text-sm"
             >
               {isEnglish ? "Design my event" : "Diseñar mi evento"}
